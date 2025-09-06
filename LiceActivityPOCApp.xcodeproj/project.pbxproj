@@ -6,11 +6,72 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F9E26AFE2E6BACCE000A882C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9E26AFD2E6BACCE000A882C /* WidgetKit.framework */; };
+		F9E26B002E6BACCE000A882C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9E26AFF2E6BACCE000A882C /* SwiftUI.framework */; };
+		F9E26B0D2E6BACD0000A882C /* live activityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F9E26AFB2E6BACCE000A882C /* live activityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F9E26B0B2E6BACD0000A882C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F9F8BDFA2E6BA81400956B87 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9E26AFA2E6BACCE000A882C;
+			remoteInfo = "live activityExtension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F9E26B0E2E6BACD0000A882C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F9E26B0D2E6BACD0000A882C /* live activityExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		F9E26AFB2E6BACCE000A882C /* live activityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "live activityExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9E26AFD2E6BACCE000A882C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F9E26AFF2E6BACCE000A882C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		F9E26B332E6BB7E8000A882C /* live activityExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "live activityExtension.entitlements"; sourceTree = "<group>"; };
 		F9F8BE022E6BA81400956B87 /* LiceActivityPOCApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiceActivityPOCApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F9E26B112E6BACD0000A882C /* Exceptions for "live activity" folder in "live activityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F9E26AFA2E6BACCE000A882C /* live activityExtension */;
+		};
+		F9E26B172E6BB202000A882C /* Exceptions for "live activity" folder in "LiceActivityPOCApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				live_activity.swift,
+				live_activityLiveActivity.swift,
+			);
+			target = F9F8BE012E6BA81400956B87 /* LiceActivityPOCApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		F9E26B012E6BACCE000A882C /* live activity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F9E26B172E6BB202000A882C /* Exceptions for "live activity" folder in "LiceActivityPOCApp" target */,
+				F9E26B112E6BACD0000A882C /* Exceptions for "live activity" folder in "live activityExtension" target */,
+			);
+			path = "live activity";
+			sourceTree = "<group>";
+		};
 		F9F8BE042E6BA81400956B87 /* LiceActivityPOCApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LiceActivityPOCApp;
@@ -19,6 +80,15 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		F9E26AF82E6BACCE000A882C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9E26B002E6BACCE000A882C /* SwiftUI.framework in Frameworks */,
+				F9E26AFE2E6BACCE000A882C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F9F8BDFF2E6BA81400956B87 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -29,10 +99,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		F9E26AFC2E6BACCE000A882C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F9E26AFD2E6BACCE000A882C /* WidgetKit.framework */,
+				F9E26AFF2E6BACCE000A882C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		F9F8BDF92E6BA81400956B87 = {
 			isa = PBXGroup;
 			children = (
+				F9E26B332E6BB7E8000A882C /* live activityExtension.entitlements */,
 				F9F8BE042E6BA81400956B87 /* LiceActivityPOCApp */,
+				F9E26B012E6BACCE000A882C /* live activity */,
+				F9E26AFC2E6BACCE000A882C /* Frameworks */,
 				F9F8BE032E6BA81400956B87 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +123,7 @@
 			isa = PBXGroup;
 			children = (
 				F9F8BE022E6BA81400956B87 /* LiceActivityPOCApp.app */,
+				F9E26AFB2E6BACCE000A882C /* live activityExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +131,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		F9E26AFA2E6BACCE000A882C /* live activityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9E26B122E6BACD0000A882C /* Build configuration list for PBXNativeTarget "live activityExtension" */;
+			buildPhases = (
+				F9E26AF72E6BACCE000A882C /* Sources */,
+				F9E26AF82E6BACCE000A882C /* Frameworks */,
+				F9E26AF92E6BACCE000A882C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F9E26B012E6BACCE000A882C /* live activity */,
+			);
+			name = "live activityExtension";
+			packageProductDependencies = (
+			);
+			productName = "live activityExtension";
+			productReference = F9E26AFB2E6BACCE000A882C /* live activityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		F9F8BE012E6BA81400956B87 /* LiceActivityPOCApp */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = F9F8BE0D2E6BA81500956B87 /* Build configuration list for PBXNativeTarget "LiceActivityPOCApp" */;
@@ -55,10 +160,12 @@
 				F9F8BDFE2E6BA81400956B87 /* Sources */,
 				F9F8BDFF2E6BA81400956B87 /* Frameworks */,
 				F9F8BE002E6BA81400956B87 /* Resources */,
+				F9E26B0E2E6BACD0000A882C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F9E26B0C2E6BACD0000A882C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F9F8BE042E6BA81400956B87 /* LiceActivityPOCApp */,
@@ -80,6 +187,9 @@
 				LastSwiftUpdateCheck = 1640;
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
+					F9E26AFA2E6BACCE000A882C = {
+						CreatedOnToolsVersion = 16.4;
+					};
 					F9F8BE012E6BA81400956B87 = {
 						CreatedOnToolsVersion = 16.4;
 					};
@@ -100,11 +210,19 @@
 			projectRoot = "";
 			targets = (
 				F9F8BE012E6BA81400956B87 /* LiceActivityPOCApp */,
+				F9E26AFA2E6BACCE000A882C /* live activityExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		F9E26AF92E6BACCE000A882C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F9F8BE002E6BA81400956B87 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +233,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		F9E26AF72E6BACCE000A882C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F9F8BDFE2E6BA81400956B87 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +249,71 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		F9E26B0C2E6BACD0000A882C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9E26AFA2E6BACCE000A882C /* live activityExtension */;
+			targetProxy = F9E26B0B2E6BACD0000A882C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		F9E26B0F2E6BACD0000A882C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = "live activityExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 95B9YTC3G2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "live activity/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "live activity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.takasurazeem.LiceActivityPOCApp.live-activity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F9E26B102E6BACD0000A882C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = "live activityExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 95B9YTC3G2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "live activity/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "live activity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.takasurazeem.LiceActivityPOCApp.live-activity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		F9F8BE0B2E6BA81500956B87 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -257,6 +446,7 @@
 				DEVELOPMENT_TEAM = 95B9YTC3G2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "This app uses notifications to keep you updated on important activities.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -287,6 +477,7 @@
 				DEVELOPMENT_TEAM = 95B9YTC3G2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "This app uses notifications to keep you updated on important activities.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -309,6 +500,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		F9E26B122E6BACD0000A882C /* Build configuration list for PBXNativeTarget "live activityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9E26B0F2E6BACD0000A882C /* Debug */,
+				F9E26B102E6BACD0000A882C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		F9F8BDFD2E6BA81400956B87 /* Build configuration list for PBXProject "LiceActivityPOCApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

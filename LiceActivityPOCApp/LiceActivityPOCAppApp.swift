@@ -7,6 +7,7 @@
 
 import SwiftUI
 import UserNotifications
+import ActivityKit
 
 class AppDelegate: NSObject, UIApplicationDelegate, ObservableObject {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey : Any]? = nil) -> Bool {
@@ -45,10 +46,12 @@ class AppDelegate: NSObject, UIApplicationDelegate, ObservableObject {
 @main
 struct LiceActivityPOCAppApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    @StateObject private var liveActivityManager = LiveActivityManager.shared
     
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(liveActivityManager)
         }
     }
 }
