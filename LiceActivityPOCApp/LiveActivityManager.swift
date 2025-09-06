@@ -7,11 +7,12 @@
 //  Responsibilities:
 //  - Observe push-to-start token (iOS 17.2+) and log it
 //  - Observe authorization state and log transitions
-//  - (Future) Could manage active activity references for updates/end
+//  - Manage active activity references for updates/end
 //
 //  Notes:
-//  - Keeps UI lightweight; primary retrieval path is Xcode console logs
-//  - Avoids starting activities locally (push-to-start focus)
+//  - Managed by AppDelegate for app-wide lifecycle
+//  - Primary retrieval path is Xcode console logs
+//  - Focuses on push-to-start workflow
 //
 
 import Foundation
@@ -20,8 +21,6 @@ import OSLog
 
 @MainActor
 final class LiveActivityManager: ObservableObject {
-    static let shared = LiveActivityManager()
-    
     @Published private(set) var pushToStartTokenHex: String = ""
     @Published private(set) var areActivitiesEnabled: Bool = false
     
@@ -29,7 +28,7 @@ final class LiveActivityManager: ObservableObject {
     private var activityUpdatesTask: Task<Void, Never>? = nil
     private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "LiveActivity", category: "LiveActivityManager")
     
-    private init() {
+    init() {
         setup()
     }
     
@@ -110,6 +109,10 @@ final class LiveActivityManager: ObservableObject {
             self.log.info("activityUpdates sequence ended")
         }
     }
-
-
+    
+    // MARK: - Cleanup
+    deinit {
+        tokenTask?.cancel()
+        activityUpdatesTask?.cancel()
+    }
 }
